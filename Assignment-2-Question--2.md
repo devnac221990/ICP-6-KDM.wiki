@@ -1,0 +1,1 @@
+## Find the coherence score and record it.
