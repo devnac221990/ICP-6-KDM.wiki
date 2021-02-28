@@ -6,7 +6,7 @@ Description: In the pyLDAvis visualization for each of the 10 runs, it can be ob
 # 1st RUN 
 ![Alt text](https://github.com/devnac221990/ICP-6-KDM/blob/main/Screenshots/Question%202/1st%20run/task%201-3%20lda%20visualization.JPG?raw=true)
 
-#2nd RUN
+# 2nd RUN
 ![Alt text](https://github.com/devnac221990/ICP-6-KDM/blob/main/Screenshots/Question%202/2nd%20Run/step%204%20lda%20visulaization.JPG?raw=true)
 
 # 3rd RUN
