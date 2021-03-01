@@ -61,8 +61,8 @@ In the second run the hyperparameters are set as follows:
 
 
 In the third run the hyperparameters are set as follows:
-1) Number of topics: 20
-2) Number of passes: 8
+1) Number of topics: 8
+2) Number of passes: 20
 3) Alpha value: Symmetric
 
 ![Alt text](https://github.com/devnac221990/ICP-6-KDM/blob/main/Screenshots/Question%202/3rd%20Run/task%203-1%20lda.JPG?raw=true)
@@ -86,8 +86,8 @@ In the fourth run the hyperparameters are set as follows:
 # 5th RUN
 
 In the fifth run the hyperparameters are set as follows:
-1) Number of topics: 5
-2) Number of passes: 18
+1) Number of topics: 3
+2) Number of passes: 10
 3) Alpha value: 0.01
 
 ![Alt text](https://github.com/devnac221990/ICP-6-KDM/blob/main/Screenshots/Question%202/5th%20Run/task%205-1%20lda.JPG?raw=true)
@@ -113,7 +113,7 @@ In the sixth run the hyperparameters are set as follows:
 In the seventh run the hyperparameters are set as follows:
 1) Number of topics: 8
 2) Number of passes: 20
-3) Alpha value: symmetric
+3) Alpha value: auto
 
 ![Alt text](https://github.com/devnac221990/ICP-6-KDM/blob/main/Screenshots/Question%202/7th%20run/task%207-1%20lda.JPG?raw=true)
 ![Alt text](https://github.com/devnac221990/ICP-6-KDM/blob/main/Screenshots/Question%202/7th%20run/task%207-3%20coherence.JPG?raw=true)
@@ -124,7 +124,7 @@ In the seventh run the hyperparameters are set as follows:
 In the eighth run the hyperparameters are set as follows:
 1) Number of topics: 8
 2) Number of passes: 20
-3) Alpha value: symmetric
+3) Alpha value: auto
 
 ![Alt text](https://github.com/devnac221990/ICP-6-KDM/blob/main/Screenshots/Question%202/8th%20run/task%208-1%20lda.JPG?raw=true)
 ![Alt text](https://github.com/devnac221990/ICP-6-KDM/blob/main/Screenshots/Question%202/8th%20run/task%208-3%20coherence.JPG?raw=true)
